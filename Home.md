@@ -1,2 +1,4 @@
 # Welcome to the Garbage OS wiki
-There isn't much here, but there isn't much yet in the code either, so you're good! ^_^
+
+This wiki documents what Garbage OS is, how it works, and details about the environment in which it runs code.
+
